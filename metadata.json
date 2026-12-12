@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Studio",
+  "description": "GitHub OAuth orqali tizimga kirish va repozitoriyalarni boshqarish oynasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
